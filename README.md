@@ -56,7 +56,7 @@ print(plan)
 
 # Program :
 
-```
+```python
 
 from collections import deque
 
